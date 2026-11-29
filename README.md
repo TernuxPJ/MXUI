@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://raw.githubusercontent.com/TernuxPJ/TernuxPJ/main/banner.png" alt="MX-UI" width="240" />
+  <img src="static/img/mxui-icon.png" alt="MX-UI" width="128" />
 </p>
 
 <h1 align="center">MX-UI</h1>
